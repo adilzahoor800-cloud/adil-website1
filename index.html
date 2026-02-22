@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Adil Digital APP - adil.com</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+        header {
+            background: #0a3d62;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background: #3c6382;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+        section {
+            padding: 40px;
+            text-align: center;
+        }
+        .services {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .card {
+            background: #f1f1f1;
+            margin: 15px;
+            padding: 20px;
+            width: 250px;
+            box-shadow: 0 0 10px gray;
+            border-radius: 10px;
+        }
+        footer {
+            background: #0a3d62;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+        .whatsapp-btn {
+            display: inline-block;
+            background: green;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+        .email-link {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+            color: #0a3d62;
+        }
+        form input, form textarea {
+            width: 80%;
+            padding: 10px;
+            margin: 10px 0;
+        }
+        form button {
+            padding: 10px 20px;
+            background: #0a3d62;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        @media(max-width: 600px){
+            .services{
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Adil Digital APP</h1>
+    <p>Welcome to adil.com</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Services</a>
+    <a href="#">Contact</a>
+</nav>
+
+<section>
+    <h2>About Us</h2>
+    <p>Adil Digital APP provides high-quality and professional services. Our mission is to build trust and deliver the best solutions to our customers.</p>
+</section>
+
+<section>
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Digital Services</h3>
+            <p>We provide online business and web solutions.</p>
+        </div>
+        <div class="card">
+            <h3>Marketing</h3>
+            <p>We offer social media and business marketing services.</p>
+        </div>
+        <div class="card">
+            <h3>Customer Support</h3>
+            <p>We provide 24/7 customer support services.</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Contact Us</h2>
+    <p>Phone: 03425142256</p>
+    <p>Email: <a class="email-link" href="mailto:adilzahoor800@gmail.com">adilzahoor800@gmail.com</a></p>
+    <a class="whatsapp-btn" href="https://wa.me/923425142256" target="_blank">Chat on WhatsApp</a>
+
+    <h3>Send Us a Message</h3>
+    <form>
+        <input type="text" placeholder="Your Name" required><br>
+        <input type="email" placeholder="Your Email" required><br>
+        <textarea rows="4" placeholder="Your Message" required></textarea><br>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 adil.com - All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
